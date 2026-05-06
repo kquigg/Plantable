@@ -1,0 +1,32 @@
+plant_name,category,min_zone,max_zone,sun,start_indoors_weeks_before_last_frost,start_weeks_from_last_frost,end_weeks_from_last_frost,days_to_maturity,container_friendly,shade_tolerant,notes
+Cilantro,Herbs,2,11,Part shade,0,-4,6,45,Yes,Yes,Cool-season herb; bolts in heat
+Parsley,Herbs,3,10,Part shade,8,-2,10,75,Yes,Yes,Slow germination but reliable
+Chives,Herbs,3,10,Part shade,8,-4,12,60,Yes,Yes,Hardy perennial herb
+Basil,Herbs,4,11,Full sun,6,2,14,60,Yes,No,Needs warmth; frost sensitive
+Mint,Herbs,3,10,Part shade,8,0,14,60,Yes,Yes,Best grown in containers
+Thyme,Herbs,4,9,Full sun,8,1,14,70,Yes,Partial,Drought tolerant herb
+Oregano,Herbs,4,9,Full sun,8,1,14,70,Yes,Partial,Spreads easily
+Dill,Herbs,2,11,Full sun,0,-2,8,50,Yes,Partial,Attracts pollinators
+Lettuce,Vegetables,2,11,Part shade,4,-4,6,45,Yes,Yes,Cool-season leafy green
+Spinach,Vegetables,2,11,Part shade,4,-4,4,40,Yes,Yes,Cold hardy crop
+Arugula,Vegetables,2,11,Part shade,0,-4,6,35,Yes,Yes,Fast-growing green
+Kale,Vegetables,2,10,Part shade,6,-4,10,55,Yes,Yes,Very cold tolerant
+Swiss Chard,Vegetables,3,10,Part shade,4,-2,12,55,Yes,Yes,Colorful stems
+Carrots,Vegetables,3,10,Full sun,0,-3,8,70,No,No,Needs loose soil
+Radish,Vegetables,2,11,Full sun,0,-4,6,30,Yes,No,Very fast crop
+Beets,Vegetables,2,10,Full sun,0,-3,8,55,Yes,Partial,Edible greens and roots
+Peas,Vegetables,3,9,Part sun,0,-6,2,60,Yes,Partial,Cool-season climbing plant
+Tomatoes,Vegetables,4,11,Full sun,6,2,12,80,Yes,No,Needs warm soil
+Peppers,Vegetables,4,11,Full sun,8,2,12,75,Yes,No,Heat loving plant
+Zucchini,Vegetables,3,10,Full sun,4,2,12,55,No,No,Very productive plant
+Cucumbers,Vegetables,3,10,Full sun,4,2,12,60,Yes,No,Climbing or bush types
+Nasturtium,Edible flowers,2,11,Part sun,0,1,10,55,Yes,Partial,Edible flowers; pest deterrent
+Calendula,Edible flowers,2,11,Full sun,6,-2,8,60,Yes,Partial,Cool-season edible flower
+Borage,Edible flowers,3,10,Full sun,0,1,10,55,Yes,No,Pollinator favorite
+Zinnia,Cut flowers,3,10,Full sun,4,2,12,70,Yes,No,Bright summer blooms
+Cosmos,Cut flowers,3,10,Full sun,4,2,12,65,Yes,No,Very easy to grow
+Sunflower,Cut flowers,3,10,Full sun,0,2,12,80,No,No,Tall statement plant
+Sweet Pea,Cut flowers,3,8,Part sun,6,-6,2,75,Yes,Partial,Cool-season flower; dislikes heat
+Marigold,Pollinators,2,11,Full sun,6,1,12,60,Yes,No,Companion plant; pest control
+Lavender,Pollinators,5,9,Full sun,10,2,12,90,Yes,No,Prefers dry soil
+Echinacea,Pollinators,3,9,Full sun,8,2,12,90,No,No,Perennial pollinator plant
